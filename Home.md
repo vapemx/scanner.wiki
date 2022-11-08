@@ -53,7 +53,7 @@ De manera opcional podemos agregar un archivo de salida.
 `py scanner.py --file entrada.txt --output salida.txt`
 
 
-### Herramientas
+## Herramientas
 
 - Análisis de archivos en general
 - Análisis de imágenes
