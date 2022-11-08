@@ -34,7 +34,7 @@ A continuación se desplegará un menú interactivo donde podemos elegir qué es
 ### Parámetros
 
 Si queremos escanear por lotes primero debemos de crear un archivo de texto (.txt) en donde se escriba
-lo que se desea analizar.
+lo que se desea analizar. El programa detectará automáticamente qué es cada cosa.
 
 Ejemplo
 
@@ -52,11 +52,13 @@ De manera opcional podemos agregar un archivo de salida.
 
 `py scanner.py --file entrada.txt --output salida.txt`
 
+*Esto tomará y arrojará los archivos tomando en cuenta el directorio raiz del script, en caso de querer lo contrario, escribir la ruta del (los archivos).
 
-## Herramientas
 
-- Análisis de archivos en general
-- Análisis de imágenes
-- Análisis de páginas web
-- Análisis de PDFs
-- Análisis de IPs
+### Herramientas
+
+- [Análisis de archivos en general](https://github.com/vapemx/scanner/wiki/Descripción-de-Funciones#análisis-de-archivos-en-general)
+- [Análisis de imágenes](https://github.com/vapemx/scanner/wiki/Descripción-de-Funciones#análisis-de-imágenes)
+- [Análisis de páginas web](https://github.com/vapemx/scanner/wiki/Descripción-de-Funciones#análisis-de-páginas-web)
+- [Análisis de PDFs](https://github.com/vapemx/scanner/wiki/Descripción-de-Funciones#análisis-de-pdfs)
+- [Análisis de IPs](https://github.com/vapemx/scanner/wiki/Descripción-de-Funciones#análisis-de-ips)
