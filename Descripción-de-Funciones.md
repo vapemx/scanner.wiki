@@ -61,3 +61,17 @@ Una vez iniciada la función en el modo interactivo, se le pide al usuario que i
 En caso de utilizar el programa a través de parámetros, la IP se tomará automáticamente según corresponda.
 
 El resultado se arrojará en la salida correspondiente.
+
+
+## Análisis de procesos
+
+Función exclusiva para ejecuciones en windows y de forma interactiva.
+
+Una vez seleccionada esta función, se redirigirá a un segundo menú de procesos, donde se le da a escoger de qué forma quiere administrar los procesos.
+
+- Mostrar todos
+- Buscar un proceso por nombre
+- Iniciar un proceso
+- Detener un proceso 
+
+La salida de esta función es directamente en consola.
